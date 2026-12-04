@@ -15,11 +15,14 @@ padding: 10px;
 text-align: center;
 }th{
 background: #3498db;color: white;
+}h1{
+color:blue;
 }
 </style>
 </head>
 <body>
 <?php
+echo "<h1><center>INDIAN PLAYERS LIST</center></h1>";
 $players = array(
 array("Rohit Sharma", "Batsman", 45),
 array("Virat Kohli", "Batsman", 18),
