@@ -24,19 +24,13 @@ if ($password != $confirm)
 <title>Registration Form</title>
 <style>
 body {font-family: Arial;background:lightblue;
-}
-form {background: white;width: 350px;margin: 50px auto;padding: 20px;border: 1px solid gray;border-radius: 6px;
-}
-h2 {color: red;text-align: center;
-}
-input {width: 95%;padding: 7px;margin: 5px 0;border-radius:6px;
-}
-.error {
+}form {background: white;width: 350px;margin: 50px auto;padding: 20px;border: 1px solid gray;border-radius: 6px;
+}h2 {color: red;text-align: center;
+}input {width: 95%;padding: 7px;margin: 5px 0;border-radius:6px;
+}.error {
 color: red;font-size: 12px;
-}
-.success {color: #1E293B;text-align: center;
-}
-button {background:blue;color: white;padding: 8px;border: none;width: 95%;border-radius: 6px;
+}.success {color: #1E293B;text-align: center;
+}button {background:blue;color: white;padding: 8px;border: none;width: 95%;border-radius: 6px;
 }
 </style>
 </head>
@@ -54,26 +48,22 @@ Email:<br>
 <input type="text" name="email" id="email"
 onblur="checkEmail()">
 <span class="error" id="emailError">
-<?php echo $errors["email"] ?? ""; ?>
-</span><br>
+<?php echo $errors["email"] ?? ""; ?></span><br>
 Phone:<br>
 <input type="text" name="phone" id="phone"
 maxlength="10" onblur="checkPhone()">
 <span class="error" id="phoneError">
-<?php echo $errors["phone"] ?? ""; ?>
-</span><br>
+<?php echo $errors["phone"] ?? ""; ?></span><br>
 Password:<br>
 <input type="password" name="password" id="password"
 onblur="checkPassword()">
 <span class="error" id="passwordError">
-<?php echo $errors["password"] ?? ""; ?>
-</span><br>
+<?php echo $errors["password"] ?? ""; ?></span><br>
 Confirm Password:<br>
 <input type="password" name="confirm" id="confirm"
 onblur="checkConfirm()">
 <span class="error" id="confirmError">
-<?php echo $errors["confirm"] ?? ""; ?>
-</span><br><br>
+<?php echo $errors["confirm"] ?? ""; ?></span><br><br>
 <button type="submit">Register</button>
 </form>
 <script>
@@ -98,7 +88,6 @@ return true;
 }
 function checkPhone() {
 let phone = document.getElementById("phone").value;
-
 if (!/^[0-9]{10}$/.test(phone)) {
 document.getElementById("phoneError").innerHTML = "Enter 10 digits";
 return false;
